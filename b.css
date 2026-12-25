@@ -597,3 +597,105 @@
 span{
     color: #1b3764;
 }
+.da {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1240px;
+    margin: 0 auto;
+    gap: 32px;
+    margin-top: 200px;
+    margin-left: 30px;
+}
+.db {
+    width: 340px;
+}
+.dc {
+    color: #1b3764;
+    font-size: 40px;
+    line-height: 1.2;
+    margin-bottom: 16px;
+}
+.dd {
+    width: 48px;
+    height: 3px;
+    display: block;
+    margin-bottom: 20px;
+}
+.de {
+    color: #8f9ba8;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 24px;
+}
+.df {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+}
+.dg {
+    height: 18px;
+    width: auto;
+    display: block;
+}
+.dh {
+    color: #1b3764;
+    font-size: 20px;
+}
+.di {
+    color: #1b3764;
+    font-size: 16px;
+}
+.dj {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    flex: 1;
+}
+.dk {
+    background: #1b3764;
+    padding: 34px;
+}
+.dl {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 20px;
+}
+.dm {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    display: block;
+}
+.dn {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.do {
+    color: white;
+    font-size: 22px;
+}
+.dp {
+    height: 14px;
+    width: 95px;
+    display: block;
+}
+.dq {
+    color: white;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+.dr {
+    color: #c8d5e8;
+    font-size: 16px;
+    line-height: 1.55;
+}
+.ds {
+    flex: 1;
+}
+.dt {
+    display: block;
+}
