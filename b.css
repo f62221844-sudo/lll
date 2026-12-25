@@ -699,3 +699,66 @@ span{
 .dt {
     display: block;
 }
+.ka {
+    max-width: 1200px;
+    margin: 0 auto;
+    margin-top: 250px;
+}
+.kb {
+    text-align: center;
+    margin-bottom: 50px;
+}
+.kc {
+    color: #1b3764;
+    font-size: 42px;
+    margin-bottom: 16px;
+}
+.kd {
+    width: 48px;
+    height: 3px;
+}
+.ke {
+    display: flex;
+    justify-content: space-between;
+    gap: 28px;
+}
+.kf {
+    flex: 1;
+    background:white;
+}
+.kg {
+    width: 100%;
+    height: 290px;
+    display: block;
+}
+.kh {
+    padding: 26px 24px;
+}
+.ki {
+    color: #1b3764;
+    font-size: 22px;
+    line-height: 1.35;
+    margin-bottom: 12px;
+}
+.kj {
+    color: #8f9ba8;
+    font-size: 15px;
+    line-height: 1.55;
+    margin-bottom: 20px;
+}
+.kl {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.km {
+    color: #1b3764;
+    font-size: 16px;
+    border-bottom: 1px solid #1b3764;
+    padding-bottom: 2px;
+    cursor: pointer;
+}
+.kn {
+    color: #1b3764;
+    font-size: 14px;
+}
