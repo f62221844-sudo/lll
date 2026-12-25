@@ -511,3 +511,89 @@
     display: block;
     margin-right: 30px;
 }
+.za {
+    max-width: 1200px;
+    margin: 0 auto;
+    margin-top: 240px;
+}
+.zb {
+    text-align: center;
+    margin-bottom: 50px;
+}
+.zc {
+    color: #1b3764;
+    font-size: 42px;
+    margin-bottom: 16px;
+}
+.zd {
+    width: 48px;
+    height: 3px;
+    
+}
+.ze {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-bottom: 50px;
+}
+.zf {
+    background:white;
+    width: 500px;
+    box-sizing: border-box;
+    padding: 40px 44px;
+    margin-left: 50px;
+}
+.zg {
+    color: #1b3764;
+    font-size: 24px;
+    margin-bottom: 14px;
+}
+.zh {
+    color: #8f9ba8;
+    font-size: 16px;
+    line-height: 1.55;
+    margin-bottom: 24px;
+    max-width: 440px;
+}
+.zi {
+    display: flex;
+    gap: 36px;
+}
+.zj {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.zk {
+    width: 14px;
+    height: 14px;
+    display: block;
+}
+.zl {
+    color: #1b3764;
+    font-size: 18px;
+}
+.zm {
+    color: #8f9ba8;
+    font-size: 15px;
+}
+.zn {
+    text-align: center;
+}
+.zo {
+    display: inline-block;
+    background: #ffc943;
+    color: #1b3764;
+    font-size: 17px;
+    padding: 18px 54px;
+    margin-bottom: 22px;
+    cursor: pointer;
+}
+.zp {
+    color: #8f9ba8;
+    font-size: 15px;
+    line-height: 1.7;
+}
+span{
+    color: #1b3764;
+}
