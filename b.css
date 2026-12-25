@@ -762,3 +762,53 @@ span{
     color: #1b3764;
     font-size: 14px;
 }
+.ha {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: #ffc943;
+    padding: 90px 30px;
+    text-align: center;
+    box-sizing: border-box;
+    margin-top: 100px;
+}
+.hb {
+    color: #1b3764;
+    font-size: 42px;
+    margin-bottom: 18px;
+}
+.hc {
+    width: 48px;
+    height: 3px;
+    margin-bottom: 22px;
+}
+.hd {
+    color: #1b3764;
+    font-size: 17px;
+    line-height: 1.6;
+    margin-bottom: 44px;
+}
+.he {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    border: none;
+}
+.hf {
+    width: 560px;
+    background: white;
+    color: #9bb1cc;
+    font-size: 16px;
+    padding: 20px 26px;
+    text-align: left;
+    box-sizing: border-box;
+    border: none;
+}
+.hg {
+    background: #1b3764;
+    color: white;
+    font-size: 17px;
+    padding: 20px 76px;
+    cursor: pointer;
+    box-sizing: border-box;
+    border: none;
+}
